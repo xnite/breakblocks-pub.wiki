@@ -1,6 +1,6 @@
 # Request Scan
 ## Request Parameters
-**Example Request:** `/api/v1.0/scan/queue?target=192.168.0.0/24,192.168.3.0/24`
+**Example Request:** `https://api.breakblocks.com/api/v1.0/scan/queue?target=192.168.0.0/24,192.168.3.0/24`
 
 | Parameter | Description |
 | --------- | ----------- |
@@ -34,7 +34,7 @@
     "taskID": "AA12-BB34-CC56-DD78",
     "live": {
        "token": "A12B-C23D-E45F-G67H",
-       "socket": "wss://api.breakblocks.tnt/live"
+       "socket": "wss://ws.breakblocks.com/live"
     }
 }
 ```
