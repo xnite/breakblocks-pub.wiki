@@ -1,6 +1,6 @@
 # Request Server List & Filter Results
 ## Request Parameters
-**Example Request:** `/api/v1.0/servers/find?version=1.19.2&limit=2&minPlayers=10`
+**Example Request:** `https://api.breakblocks.com/api/v1.0/servers/find?version=1.19.2&limit=2&minPlayers=10`
 
 
 | Parameter     | Description |
