@@ -15,9 +15,10 @@
 
 
 ## Example Results
-```
+```json
 {
-   "count":3,
+   "displayed":3,
+   "total":77,
    "results":[
       {
          "sid":26648,
