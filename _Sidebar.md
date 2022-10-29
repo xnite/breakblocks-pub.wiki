@@ -1,5 +1,3 @@
-| Blah | Blah | Blah |
-| ---- | ---- | ---- |
-| OMG | OMG | OMG |
-| OMG | OMG | OMG |
-| LOL | LOL | LOL |
+| Resource | Description |
+| ---- | ---- |
+| [API Server](https://api.breakblocks.com/) | API endpoint address |
