@@ -9,8 +9,8 @@
 | country | Filter results based on full country name. |
 | country_code | Filter results based on country ISO code (ie- US, CA, MX) |
 | limit | Limit the number of results returned by the API |
-| maxPlayers | Filter results for servers with the maximum number of players online. |
-| minPlayers | Filter results for servers with the minimum number of players online. |
+| maxUsers| Filter results for servers with the maximum number of players online. |
+| minUsers | Filter results for servers with the minimum number of players online. |
 | org | Filter results based on ASN Organization Name (* = wildcard) |
 | region | Filter results based on continent ISO code (ie- NA, EU, AS) |
 | version | Version filter (* = wildcard) |
